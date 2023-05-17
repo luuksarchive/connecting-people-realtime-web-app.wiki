@@ -8,6 +8,6 @@
 
 # Team
 
-[Luuk](https://github.com/luukbrauckmann). 
-[Luuk](https://github.com/luukbrauckmann). 
-[Luuk](https://github.com/luukbrauckmann). 
+  [Luuk](https://github.com/luukbrauckmann)
+  [Luuk](https://github.com/luukbrauckmann)
+  [Luuk](https://github.com/luukbrauckmann)

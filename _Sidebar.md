@@ -23,3 +23,8 @@
 ## ✨ Extra's
 
 [🗒️ Notities](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/Notities)
+
+## Contactpersonen
+
+[👤 Willeke]() 
+[👤 Judith]() 

@@ -14,4 +14,4 @@
 
 # Extra's
 
-[Notities](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/Notities)
+[🗒️ Notities](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/Notities)

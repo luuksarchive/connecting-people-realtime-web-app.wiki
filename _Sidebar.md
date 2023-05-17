@@ -1,5 +1,7 @@
 # Vervoerregio Amsterdam
 
+![logo](https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/cfe132b1-d626-4966-a871-9758642e1f5f)
+
 ## 🔃 Development Life Cycle
 
 [🔍 Analyse](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/%F0%9F%94%8E-Analyse)  

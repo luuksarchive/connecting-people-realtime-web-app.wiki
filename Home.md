@@ -1,17 +1,11 @@
-# Vervoerregio Amsterdam
-
-<img width="100%" alt="image" src="https://github.com/luukbrauckmann/sprint-10-leertaak/assets/112861160/701a0580-dd25-4369-bb06-2aabe661c73e">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/a26e665b-2b73-4886-bf36-12416f36ddfe">
+  <img src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/cfe132b1-d626-4966-a871-9758642e1f5f">
+</picture>
 
 ## Teamleden
 
 ### Product owner
 - Willeke Passmore
 - Judith Pambo
- 
-### Coach
-- [Krijn Hoetmer](https://github.com/krijnhoetmer)
 
-### Studenten* [Luuk](https://github.com/luukbrauckmann)
-- [Luuk](https://github.com/luukbrauckmann)
-- [Tom](https://github.com/tom-2810)
-- [Sascha](https://github.com/sascha-davidson)

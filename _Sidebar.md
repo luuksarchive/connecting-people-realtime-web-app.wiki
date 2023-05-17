@@ -26,5 +26,5 @@
 
 ## Contactpersonen
 
-[👤 Willeke]() 
-[👤 Judith]() 
+[👤 Willeke]()  
+[👤 Judith]()  

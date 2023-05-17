@@ -15,7 +15,7 @@
 
 ## 👥 Team
 
-[👤 Krijn Hoetmer](https://github.com/krijnhoetmer)  
+[👤 Krijn](https://github.com/krijnhoetmer)  
 [👤 Luuk](https://github.com/luukbrauckmann)  
 [👤 Tom](https://github.com/tom-2810)  
 [👤 Sascha](https://github.com/sascha-davidson)  

@@ -24,7 +24,7 @@
 
 [🗒️ Notities](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/Notities)
 
-## Contactpersonen
+## 📞 Contactpersonen
 
 [👤 Willeke]()  
 [👤 Judith]()  

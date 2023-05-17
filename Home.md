@@ -11,5 +11,6 @@
 * [Krijn Hoetmer](https://github.com/krijnhoetmer)
 
 ### Studenten* [Luuk](https://github.com/luukbrauckmann)
+- [Luuk](https://github.com/luukbrauckmann)
 * [Tom](https://github.com/tom-2810)
 * [Sascha](https://github.com/sascha-davidson)

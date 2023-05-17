@@ -5,3 +5,9 @@
 3. [🏗️ bouwen](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/3.-%F0%9F%8F%97%EF%B8%8F-Bouw)
 4. [🖊️ Integreren](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/4.-%F0%9F%8C%8D-Integratie)
 5. [🧪 Testen](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/5.-%F0%9F%A7%AA-Test)
+
+# Team
+
+[Luuk](https://github.com/luukbrauckmann)
+[Luuk](https://github.com/luukbrauckmann)
+[Luuk](https://github.com/luukbrauckmann)

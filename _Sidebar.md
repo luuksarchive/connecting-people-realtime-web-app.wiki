@@ -1,4 +1,4 @@
-# Development Life Cycle
+# 🔃 Development Life Cycle
 
 [🔍 Analyseren](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/1.-%F0%9F%94%8E-Analyse)  
 [🎨 Ontwerpen](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/2.-%E2%9C%8F%EF%B8%8F-Ontwerp)  

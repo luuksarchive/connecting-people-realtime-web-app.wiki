@@ -7,10 +7,10 @@
 We hebben nog niet echt een living huisstijl voor Vervoerregio Amsterdam. Ik heb de [huisstijl ](https://github.com/luukbrauckmann/sprint-11-leertaak/blob/main/public/huisstijl/Vervoerregio%20Handboek_Huisstijl%202021.pdf)van Vervoerregio Amsterdam meer dan een halfjaar geleden bekeken toen ik voor deze opdracht gever begon in [the-client-case](https://github.com/Sascha-davidson/the-client-case). Ik heb besloten dat het handig is om deze opnieuw te bekijken. Ik kijk wat ik belangrijk vind en noteer dit, hiermee kan ik goede regels bedenken voor de living styleguid.
 
 In de huisstijl staan 5 onderdelen. Ik vind de eerste 4 onderdelen het belangrijkst. <br>Deze onderdelen zijn:
-* logo
-* kleuren
-* vormelementen
-* typografie
+* [logo](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/%E2%9C%8F%EF%B8%8F-Ontwerp#logo)
+* [kleuren](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/%E2%9C%8F%EF%B8%8F-Ontwerp#kleuren)
+* [vormelementen](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/%E2%9C%8F%EF%B8%8F-Ontwerp#vormelementen)
+* [typografie](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/%E2%9C%8F%EF%B8%8F-Ontwerp#typografie-en-voorbeeld-ontwerpen)
 * beeldtaal (deze heb ik niet behandeld)
 
 Hier kan je zien waar mijn onderzoek uit bestaat:

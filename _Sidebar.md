@@ -13,9 +13,11 @@
 [🖊️ Integratie](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/%F0%9F%8C%8D-Integratie)  
 [🧪 Test](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/%F0%9F%A7%AA-Test)  
 
+## 🧑‍🏫 Docent
+[👤 Krijn](https://github.com/krijnhoetmer)  
+
 ## 👥 Team
 
-[👤 Krijn](https://github.com/krijnhoetmer)  
 [👤 Luuk](https://github.com/luukbrauckmann)  
 [👤 Tom](https://github.com/tom-2810)  
 [👤 Sascha](https://github.com/sascha-davidson)  

@@ -15,3 +15,19 @@ In de huisstijl staan 5 onderdelen. Ik vind de eerste 4 onderdelen het belangrij
 
 Hier kan je zien waar mijn onderzoek uit bestaat:
 
+### Logo
+<img width="500" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/b38c5594-3ba0-4bd0-ad3f-93cbf1a7671e">
+
+### kleuren
+<img width="500" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/77382d78-121f-40f4-9499-34e5af7e1dd4">
+<img width="500" alt="foto met de kleuren van vervoerregio amsterdam" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/ce187e8c-d5a4-4a80-b8b1-4c7740e51b92">
+
+### vormelementen
+<img width="500" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/40f41e79-5f07-41ca-8806-19e639708aea">
+<img width="500" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/7ddd170f-0798-4031-bd3c-228e7b4a42fc">
+<img width="500" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/1ea17091-79ad-4894-8cb4-b02aa34995d8">
+<img width="500" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/3a425401-a98b-4572-bff2-1f78b83594e2">
+<img width="500" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/e4c9d6e4-746f-4a9e-a15b-a8ec1ae99971">
+
+### typografie en voorbeeld ontwerpen
+<img width="500" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/fa5d0695-ae1c-4d47-b0c5-3cb1bf3cfb93">

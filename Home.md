@@ -3,4 +3,4 @@
   <img alt="logo Vervoerregio Amsterdam" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/0b4135ba-bd04-4bf5-b975-7b0bb6aac1bf">
 </picture>
 
-> Url hier ----------->
+Welkom bij de wiki van Toolgankelijk. Een toegankelijkheids tool van Vervoerregio Amsterdam.

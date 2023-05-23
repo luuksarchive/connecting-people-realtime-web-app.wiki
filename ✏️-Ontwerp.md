@@ -31,3 +31,9 @@ Hier kan je zien waar mijn onderzoek uit bestaat:
 
 ### typografie en voorbeeld ontwerpen
 <img width="400" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/fa5d0695-ae1c-4d47-b0c5-3cb1bf3cfb93">
+
+## 📅 22 april 2023
+ontwerp header maken + onderzoen waarom het niet werkte !!foto
+
+## 📅 23 april 2023
+tom had nog een idee om de header te maken maar dit is niet werkte niet (shadow)

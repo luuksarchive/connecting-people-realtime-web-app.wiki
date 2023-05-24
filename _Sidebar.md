@@ -19,7 +19,7 @@
 
 [👤 Luuk](https://github.com/luukbrauckmann)  
 [👤 Tom](https://github.com/tom-2810)  
-[👤 Sascha](https://github.com/sascha-davidson) 
+[👤 Sascha](https://github.com/sascha-davidson)  
 [👤 Krijn](https://github.com/krijnhoetmer)   
 
 ## 📞 Contactpersonen

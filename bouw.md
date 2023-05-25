@@ -6,10 +6,26 @@ Heb de header gemaakt --- moet verhaal nog schrijven
 ## 📅 24 mei 2023
 Ik heb vandaag een bus gemaakt die van vervoerregio zou kunnen zijn. Ik heb dit kunnen doen doordat ik in mijn vooropleiding als dtp-er & mediavormgever veel geleerd en gebruik heb gemaakt van AI (Adobe Illustrator). Als stijl moet het met genoeg detail zijn maar niet te realistisch. De karakters moeten lopen zo hebben we besloten de stijl van "prison architect" te doen. Ik wilde de bus iets realisteiser maken om meer focus er op te legen.
 
-Ik ben begonnen met goede afbeldingen zoeken die ik kan gebruiken om een goede tekening/overtrek te kunnen maken. Ik heb een foto van een gvb toy bus gevonden die ik goed kon gebruiken. Er zitten geen ramen is zo ik kan goed kijken daar de binnenkant, de foto is ook van de linker zijkant gemaakt zo het komt overeen met hoe ik de bus moet maken. Vervolgens ben ik begonnen met maken, ik heb niet super netjes gewerkt, omdat het snel moet en ik verder wil met web development in plaats van werken in Illustrator. Ik ben er ongeveer een halve dag (6 -> 7 uur). Ik heb mijn voorgang gedeeld met mijn teamleden via teams zodat hun de progressie bij kunnen houden met mij tips/tops kunnen geven. Hieronder zie je hoe hij is geworden.
+Ik ben begonnen met goede afbeldingen zoeken die ik kan gebruiken om een goede tekening/overtrek te kunnen maken. Ik heb een foto van een gvb toy bus gevonden die ik goed kon gebruiken. Er zitten geen ramen is zo ik kan goed kijken daar de binnenkant, de foto is ook van de linker zijkant gemaakt zo het komt overeen met hoe ik de bus moet maken. Vervolgens ben ik begonnen met maken, ik heb niet super netjes gewerkt, omdat het snel moet en ik verder wil met web development in plaats van werken in Illustrator. Ik heb mijn voorgang gedeeld met mijn teamleden via teams zodat hun de progressie bij kunnen houden met mij tips/tops kunnen geven. 
 
+## 📅 25, 26 mei 2023
+Ik heb de svg bekeken in `visual studio code` en zag wat vervelende fouten. de eerste die ik zag was een `defs` tag. Ik heb opgezocht wat dit beteken en ik kreeg dit: "The <defs> element is used to store graphical objects that will be used at a later time. Objects created inside a <defs> element are not rendered directly. To display them you have to reference them (with a <use> element for example)". Ik denk dat dit de onderdelen die buiten mijn tekengebied staan in de svg. Deze heb ik verwijder en nu is dit inderdaad weg. 
 
+De tweede is dat de svg veel groepen met path heeft zonder benaming.<br>
+Svg zijn allemaal lagen met objecten. Ik heb deze objecten een duidelijke namen proberen te gegeven en onnodige groeperingen verwijderd. Door dit te doen hoop ik dat de svg makkelijker te lezen is. Om deze structuur beter te maken ben ik voor het mooie te veel tijd besteed, maar het werkt wel. De namen zijn wel mee gekomen en de groepering die ik heb gemaakt ook, het vervelende is dat er nog meer groepen zijn aangemaakt. dit is niet een groot probleem maar nu moet je iets meer zoeken naar de juiste groep. (die extra groepen `<g>` kan ik niet via Illustrater veranderen.)
 
-## 📅 25 mei 2023
+Hieronder kan je zien hoe de bus nu er uit ziet
+
+<img width="100%" alt="Mijn illustratie van een bus die van Vervoerregio Amsterdam kan zijn" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/6b50af43-f4ce-4300-abe2-8cd838c72a63">
+
+## 📅 26 mei 2023
 
 Ik heb de bus SVG in de HTML gezet en alvast de move in animatie eraan gekoppeld.
+
+Ik zie dat de svg nog een paar kleine schoonheid foutjes heeft. Op sommige plekken kan de de blauwe achtergrond kleur dien op plekken waar dat niet zou moeten, ook ben ik link boven de een ronding vergeten waardoor je de achtergrond kan zien. Dit heb ik vandaag ook nog aangepast, Nu zou het er goed uit moeten zien. Bekijk hieronder de fouten:
+
+<img width="300" alt="een foto van de fouten die je ziet in de svg" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/3b663efd-fcfb-4b39-8d45-178cf34b514c">
+<img width="300" alt="een foto van de fouten die je ziet in de svg" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/805f35e4-f4b9-4398-afe4-9df265a9ecf2">
+
+
+

@@ -1,7 +1,9 @@
 # 🏗️ Bouw
 
 ## 📅 23 mei 2023
-Heb de header gemaakt --- moet verhaal nog schrijven
+Vandaag ben ik begonnen met de header in elkaar zeten. Voor dat ik begonen ben heb Tom & ik (sascha) een call gehouden om ontwerpen te bespreken. Ik omschreef mijn ontdekking van de curve hen hij stelde de vraag of ik niet een schaduw kon doen. Dit is mogelijk in Illustrator zo ik probeerde het. De voordeel die dit had is dat deze in een pixel waarde staat. Het jammere is dat toen ik de svg importeerde de path in de svg kleiner zijn dan de svg zelf Hierdoor zijn ze weer niet goed uitgelijnd. Ook was de schaduw van 5px kleiner dan een 5px `hr` op de website. Ik weet niet waardoor dit om maar deze header idee kunnen we niet maken.
+
+Nu ga ik beginnen met de header maken. het is makkelijk om mijn ontwerp aan te passen (in code). Het is vooral veel dingen verwijderen en waardes aanpassen. Tijden het maken van de header heb ik rekening gehouden met Progressive Enhancement. Dit om te zorgen dat mijn header (vooral mobile header) werkt bij iedereen of ze nu wel of geen javascript hebben. 
 
 ## 📅 24 mei 2023
 Ik heb vandaag een bus gemaakt die van vervoerregio zou kunnen zijn. Ik heb dit kunnen doen doordat ik in mijn vooropleiding als dtp-er & mediavormgever veel geleerd en gebruik heb gemaakt van AI (Adobe Illustrator). Als stijl moet het met genoeg detail zijn maar niet te realistisch. De karakters moeten lopen zo hebben we besloten de stijl van "prison architect" te doen. Ik wilde de bus iets realisteiser maken om meer focus er op te legen.

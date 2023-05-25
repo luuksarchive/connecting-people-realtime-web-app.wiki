@@ -5,6 +5,8 @@ Vandaag ben ik begonnen met de header in elkaar zeten. Voor dat ik begonen ben h
 
 Nu ga ik beginnen met de header maken. het is makkelijk om mijn ontwerp aan te passen (in code). Het is vooral veel dingen verwijderen en waardes aanpassen. Tijden het maken van de header heb ik rekening gehouden met Progressive Enhancement. Dit om te zorgen dat mijn header (vooral mobile header) werkt bij iedereen of ze nu wel of geen javascript hebben. 
 
+<img width="300" alt="foto van de header die ik heb gemaakt" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/70e3cc54-95c1-4621-b80b-c0d0e6dd6479">
+
 ## 📅 24 mei 2023
 Ik heb vandaag een bus gemaakt die van vervoerregio zou kunnen zijn. Ik heb dit kunnen doen doordat ik in mijn vooropleiding als dtp-er & mediavormgever veel geleerd en gebruik heb gemaakt van AI (Adobe Illustrator). Als stijl moet het met genoeg detail zijn maar niet te realistisch. De karakters moeten lopen zo hebben we besloten de stijl van "prison architect" te doen. Ik wilde de bus iets realisteiser maken om meer focus er op te legen.
 

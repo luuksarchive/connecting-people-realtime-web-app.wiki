@@ -1,11 +1,13 @@
 # 🎨 Ontwerp
 
 ## 📅 17 april 2023
+Wij hebben een idee om een leuke bus gimmick te maken waar gebruikers mee in kunnen checken. De bus komt bij het bezoeken van de website van links het scherm in rijden. Je hebt dan 30 seconden om in te checken. Gebruikers kunnen van elkaar zien of ze ingecheckt zijn. Na 30 seconden vertrekt de bus en komt een seconde er na een lege bus weer in beeld rijden. We willen ook misschien als daar tijd voor is maken dat mensen rond kunnen lopen met poppetjes als een soort spelletje. Elk poppetje krijgt een random kleuren combinatie, zodat ze op verschillende schermen jezelf kan onderscheiden.
 
-> foto en onderzoek van socket interactie
+<img width="100%" alt="Tekening van alle faces die een gebruiker kan meemaken" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/96214d8e-2db3-478e-9cd7-9437801989d9">
+<img width="100%" alt="Tekening van wat wij gaan maken en de gebruiker kan doen" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/75dba75d-29f3-4fcc-bf32-b5388de5f345">
+<img width="100%" alt="Tekening van wat voor socket.io interactie wij gaan maken" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/9eb81383-5291-4cb1-8e82-c90b14fed191">
 
-
-## 📅 17, 18, 19 april 2023
+## 📅 17, 18, 19 mei 2023
 We hebben nog niet echt een living huisstijl voor Vervoerregio Amsterdam. Ik heb de [huisstijl ](https://github.com/luukbrauckmann/sprint-11-leertaak/blob/main/public/huisstijl/Vervoerregio%20Handboek_Huisstijl%202021.pdf)van Vervoerregio Amsterdam meer dan een halfjaar geleden bekeken toen ik voor deze opdracht gever begon in [the-client-case](https://github.com/Sascha-davidson/the-client-case). Ik heb besloten dat het handig is om deze opnieuw te bekijken. Ik kijk wat ik belangrijk vind en noteer dit, hiermee kan ik goede regels bedenken voor de living styleguid.
 
 In de huisstijl staan 5 onderdelen. Ik vind de eerste 4 onderdelen het belangrijkst. <br>Deze onderdelen zijn:
@@ -34,17 +36,12 @@ Hier kan je zien waar mijn onderzoek uit bestaat:
 ### typografie en voorbeeld ontwerpen
 <img width="400" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/fa5d0695-ae1c-4d47-b0c5-3cb1bf3cfb93">
 
-## 📅 22 april 2023
+## 📅 22 mei 2023
 ontwerp header maken + onderzoen waarom het niet werkte !!foto
 
-## 📅 23 april 2023
+Ik heb als ontwerp voor inspiratie gekeken naar bestande style's van Vervoerregio Amsterdam. Een onderdeel is een magenta bal met de curve van curv er in. Dit gebruiken ze in papier ontwerpen, deze ontwerpt wilde ik gebruiken in de website. Ik heb meerdere dingen geprobeerd om het te maken, maar elke keer zijn de line diktes niet het zelfde of zijn niet gelijk uitgelijnd. Zelfs toen ik het goed had hoefde je alleen maar in en uit te zoemen en de het was weer verkeert. IK heb toen besloten om er een tekening van te maken en kijken waarom het verkeerd gaat. 
+
+<img width="100%" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/f3e270ad-e084-4c73-8938-f02d43a0054c">
+
+## 📅 23 mei 2023
 tom had nog een idee om de header te maken maar dit is niet werkte niet (shadow)
-
-## 📅 17 mei 2023
-
-Wij hebben een idee om een leuke bus gimmick te maken waar gebruikers mee in kunnen checken. De bus komt bij het bezoeken van de website van links het scherm in rijden. Je hebt dan 30 seconden om in te checken. Gebruikers kunnen van elkaar zien of ze ingecheckt zijn. Na 30 seconden vertrekt de bus en komt een seconde er na een lege bus weer in beeld rijden. We willen ook misschien als daar tijd voor is maken dat mensen rond kunnen lopen met poppetjes als een soort spelletje. Elk poppetje krijgt een random kleuren combinatie, zodat ze op verschillende schermen jezelf kan onderscheiden.
-
- 
-![E520C1C0-761D-4289-A5A5-A61C000381D0_1_105_c](https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/96214d8e-2db3-478e-9cd7-9437801989d9)
-![662A830B-D60E-4965-8CCF-D042A622F61A_1_105_c](https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/75dba75d-29f3-4fcc-bf32-b5388de5f345)
-![D728054E-CC21-4A21-A02B-AB06C9E28DEE_1_105_c](https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/9eb81383-5291-4cb1-8e82-c90b14fed191)

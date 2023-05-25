@@ -39,9 +39,11 @@ Hier kan je zien waar mijn onderzoek uit bestaat:
 ## 📅 22 mei 2023
 ontwerp header maken + onderzoen waarom het niet werkte !!foto
 
-Ik heb als ontwerp voor inspiratie gekeken naar bestande style's van Vervoerregio Amsterdam. Een onderdeel is een magenta bal met de curve van curv er in. Dit gebruiken ze in papier ontwerpen, deze ontwerpt wilde ik gebruiken in de website. Ik heb meerdere dingen geprobeerd om het te maken, maar elke keer zijn de line diktes niet het zelfde of zijn niet gelijk uitgelijnd. Zelfs toen ik het goed had hoefde je alleen maar in en uit te zoemen en de het was weer verkeert. IK heb toen besloten om er een tekening van te maken en kijken waarom het verkeerd gaat. 
+Ik heb als ontwerp voor inspiratie gekeken naar bestande style's van Vervoerregio Amsterdam. Een onderdeel is een magenta balk met de curve er in. Dit gebruiken ze in papier ontwerpen, deze ontwerpt wilde ik gebruiken in de website. Ik heb meerdere dingen geprobeerd om het te maken, maar elke keer zijn de line diktes niet het zelfde of zijn niet gelijk uitgelijnd. Zelfs toen ik het goed had hoefde je alleen maar in en uit te zoemen en de het was weer verkeert. IK heb toen besloten om er een tekening van te maken en kijken waarom het verkeerd gaat. 
 
 <img width="100%" alt="foto van mijn schets/ontwerp boek" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/f3e270ad-e084-4c73-8938-f02d43a0054c">
+
+Tot conclusie is dat het niet mogelijk is om zo lijn te maken. Als ontwerp vinden we het mooier om de grijze achtergrond kleur die wij gebruikte weg te doen. Het straalt niet de huisstijl van Vervoerregio Amsterdam uit. Door dat we dit besloten hebben kunnen we niet meer een curve in de header plaatsen. Hierdoor heb ik besloten en de header een Breede balk te maken zoals ze dit nu op hun website hebben. Om te kijken of dit toepaselijk is bij onze andere ontwerpen heb ik in [figma](https://www.figma.com/file/Zg2cIjDVn4ctH4lHHgkORG/Layouts?type=design&node-id=0-1&t=YuThY18NXv2PTTga-0) gekeken of het passelijk is. Wij vinden het passelijk genoeg om dit als header te doen.
 
 ## 📅 23 mei 2023
 tom had nog een idee om de header te maken maar dit is niet werkte niet (shadow)

@@ -8,11 +8,15 @@ Nu ga ik beginnen met de header maken. het is makkelijk om mijn ontwerp aan te p
 <img width="100%" alt="foto van de header die ik heb gemaakt" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/c0024d26-9782-4766-bd27-ad7aa26f22cf">
 
 ## 📅 24 mei 2023
+
 Ik heb vandaag een bus gemaakt die van vervoerregio zou kunnen zijn. Ik heb dit kunnen doen doordat ik in mijn vooropleiding als dtp-er & mediavormgever veel geleerd en gebruik heb gemaakt van AI (Adobe Illustrator). Als stijl moet het met genoeg detail zijn maar niet te realistisch. De karakters moeten lopen zo hebben we besloten de stijl van "prison architect" te doen. Ik wilde de bus iets realisteiser maken om meer focus er op te legen.
 
 Ik ben begonnen met goede afbeldingen zoeken die ik kan gebruiken om een goede tekening/overtrek te kunnen maken. Ik heb een foto van een gvb toy bus gevonden die ik goed kon gebruiken. Er zitten geen ramen is zo ik kan goed kijken daar de binnenkant, de foto is ook van de linker zijkant gemaakt zo het komt overeen met hoe ik de bus moet maken. Vervolgens ben ik begonnen met maken, ik heb niet super netjes gewerkt, omdat het snel moet en ik verder wil met web development in plaats van werken in Illustrator. Ik heb mijn voorgang gedeeld met mijn teamleden via teams zodat hun de progressie bij kunnen houden met mij tips/tops kunnen geven. 
 
 ## 📅 25, 26 mei 2023
+
+De bus was nog niet hellemaal af. De bestuurder, trap en de ramen in de achtergrond ontbrak ik. deze heb ik vandaag gemaakt en toegepast, zo nu is de bus hellemaal af.
+
 Ik heb de svg bekeken in `visual studio code` en zag wat vervelende fouten. de eerste die ik zag was een `defs` tag. Ik heb opgezocht wat dit beteken en ik kreeg dit: "The <defs> element is used to store graphical objects that will be used at a later time. Objects created inside a <defs> element are not rendered directly. To display them you have to reference them (with a <use> element for example)". Ik denk dat dit de onderdelen die buiten mijn tekengebied staan in de svg. Deze heb ik verwijder en nu is dit inderdaad weg. 
 
 De tweede is dat de svg veel groepen met path heeft zonder benaming.<br>

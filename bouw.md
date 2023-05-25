@@ -22,7 +22,7 @@ Hieronder kan je zien hoe de bus nu er uit ziet
 
 Ik heb de bus SVG in de HTML gezet en alvast de move in animatie eraan gekoppeld.
 
-Ik zie dat de svg nog een paar kleine schoonheid foutjes heeft. Op sommige plekken kan de de blauwe achtergrond kleur dien op plekken waar dat niet zou moeten, ook ben ik link boven de een ronding vergeten waardoor je de achtergrond kan zien. Dit heb ik vandaag ook nog aangepast, Nu zou het er goed uit moeten zien. Bekijk hieronder de fouten:
+Ik zie dat de svg nog een paar kleine schoonheid foutjes heeft. Op sommige plekken kan de de blauwe achtergrond kleur dien op plekken waar dat niet zou moeten, ook ben ik link boven de een ronding vergeten waardoor je de achtergrond kan zien. Dit komt doordat svg werkt met coordinaten en angles. Dit zijn wiskundige vormules en sommige dingen kunne een klein beetje verplaatsen, dit is wat je ziet. Je kan dit vorkomen door onderdelen van de svg elkaar te laten overslapen zodat het meer speelruimte heeft. Dit heb ik vandaag ook nog aangepast, Nu zou het er goed uit moeten zien. Bekijk hieronder de fouten:
 
 <img width="300" alt="een foto van de fouten die je ziet in de svg" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/3b663efd-fcfb-4b39-8d45-178cf34b514c">
 <img width="300" alt="een foto van de fouten die je ziet in de svg" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/805f35e4-f4b9-4398-afe4-9df265a9ecf2">

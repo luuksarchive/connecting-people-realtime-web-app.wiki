@@ -39,3 +39,12 @@ ontwerp header maken + onderzoen waarom het niet werkte !!foto
 
 ## 📅 23 april 2023
 tom had nog een idee om de header te maken maar dit is niet werkte niet (shadow)
+
+## 📅 17 mei 2023
+
+Wij hebben een idee om een leuke bus gimmick te maken waar gebruikers mee in kunnen checken. De bus komt bij het bezoeken van de website van links het scherm in rijden. Je hebt dan 30 seconden om in te checken. Gebruikers kunnen van elkaar zien of ze ingecheckt zijn. Na 30 seconden vertrekt de bus en komt een seconde er na een lege bus weer in beeld rijden. We willen ook misschien als daar tijd voor is maken dat mensen rond kunnen lopen met poppetjes als een soort spelletje. Elk poppetje krijgt een random kleuren combinatie, zodat ze op verschillende schermen jezelf kan onderscheiden.
+
+ 
+![E520C1C0-761D-4289-A5A5-A61C000381D0_1_105_c](https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/96214d8e-2db3-478e-9cd7-9437801989d9)
+![662A830B-D60E-4965-8CCF-D042A622F61A_1_105_c](https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/75dba75d-29f3-4fcc-bf32-b5388de5f345)
+![D728054E-CC21-4A21-A02B-AB06C9E28DEE_1_105_c](https://github.com/luukbrauckmann/sprint-11-leertaak/assets/47314813/9eb81383-5291-4cb1-8e82-c90b14fed191)

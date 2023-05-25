@@ -13,7 +13,7 @@ Ik heb vandaag een bus gemaakt die van vervoerregio zou kunnen zijn. Ik heb dit 
 
 Ik ben begonnen met goede afbeldingen zoeken die ik kan gebruiken om een goede tekening/overtrek te kunnen maken. Ik heb een foto van een gvb toy bus gevonden die ik goed kon gebruiken. Er zitten geen ramen is zo ik kan goed kijken daar de binnenkant, de foto is ook van de linker zijkant gemaakt zo het komt overeen met hoe ik de bus moet maken. Vervolgens ben ik begonnen met maken, ik heb niet super netjes gewerkt, omdat het snel moet en ik verder wil met web development in plaats van werken in Illustrator. Ik heb mijn voorgang gedeeld met mijn teamleden via teams zodat hun de progressie bij kunnen houden met mij tips/tops kunnen geven. 
 
-## 📅 25, 26 mei 2023
+## 📅 25 mei 2023
 
 De bus was nog niet hellemaal af. De bestuurder, trap en de ramen in de achtergrond ontbrak ik. deze heb ik vandaag gemaakt en toegepast, zo nu is de bus hellemaal af.
 
@@ -26,7 +26,7 @@ Hieronder kan je zien hoe de bus nu er uit ziet
 
 <img width="100%" alt="Mijn illustratie van een bus die van Vervoerregio Amsterdam kan zijn" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/6b50af43-f4ce-4300-abe2-8cd838c72a63">
 
-## 📅 26 mei 2023
+<br><br><br>
 
 Ik heb de bus SVG in de HTML gezet en alvast de move in animatie eraan gekoppeld.
 

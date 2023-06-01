@@ -6,3 +6,4 @@
 ## Punten
 
 - Aantal punten automatische check (automatische lighthouse check)
+- Checklist indelen in minimaal vereiste en optioneel/bevorderd 

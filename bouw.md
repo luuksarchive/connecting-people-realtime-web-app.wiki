@@ -36,8 +36,8 @@ Ik zie dat de svg nog een paar kleine schoonheid foutjes heeft. Op sommige plekk
 <img width="300" alt="een foto van de fouten die je ziet in de svg" src="https://github.com/luukbrauckmann/sprint-11-leertaak/assets/112861160/805f35e4-f4b9-4398-afe4-9df265a9ecf2">
 
 ## 📅 30 mei 2023
-
+beter header, footer, hero
 ## 📅 31 mei 2023
-
+form (dialog), Progressive Enhancement
 ## 📅 31 juni 2023
 

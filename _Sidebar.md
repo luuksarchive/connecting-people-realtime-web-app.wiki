@@ -11,7 +11,7 @@
 
 [🔍 Analyse](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/analyse)  
 [🎨 Ontwerp](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/ontwerp)  
-[🏗️ bouw](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/bouw)  
+[🏗️ Bouw](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/bouw)  
 [🌍 Integratie](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/integratie)  
 [🧪 Test](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/test)  
 
